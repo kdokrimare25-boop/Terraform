@@ -1,0 +1,31 @@
+# Local .terraform directories
+**/.terraform/
+
+# .tfstate files (these contain your live infrastructure state, sometimes with sensitive details)
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude sensitive variables file
+# Note: terraform.tfvars is included here as ignored because in real-world scenarios, 
+# it can contain credentials or sensitive configurations. 
+# However, you can keep a "terraform.tfvars.example" file tracked in git!
+# For learning purposes, we keep our sample terraform.tfvars in this repo.
+# *.tfvars
+
+# Exclude override files
+*.tf_override
+*.tf_override.json
+*_override.tf
+*_override.tf.json
+
+# Include override files for specific paths
+!override.tf
+!override.tf.json
+
+# Exclude CLI config files
+.terraformrc
+terraform.rc
