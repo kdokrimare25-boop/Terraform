@@ -1,25 +1,5 @@
-# ==============================================================================
-# terraform.tfvars.example
-# ==============================================================================
-# Copy this file to 'terraform.tfvars' and update the values to match your target environment.
-
-# The AWS region where your network will reside (e.g. ap-south-1)
-aws_region = "ap-south-1"
-
-# The CIDR IP address block for the VPC
-vpc_cidr = "10.0.0.0/16"
-
-# Individual subnet IP address ranges
-public_subnet_cidrs = [
-  "10.0.1.0/24",
-  "10.0.2.0/24"
-]
-
-# The Availability Zones to place each subnet in
-availability_zones = [
-  "ap-south-1a",
-  "ap-south-1b"
-]
-
-# Tagging environment prefix
-environment = "learning-vpc"
+aws_region          = "ap-south-1"
+vpc_cidr            = "10.0.0.0/16"
+public_subnet_cidrs = ["10.0.1.0/24", "10.0.2.0/24"]
+availability_zones  = ["ap-south-1a", "ap-south-1b"]
+environment         = "learning-vpc"

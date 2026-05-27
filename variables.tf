@@ -1,17 +1,11 @@
-# ==============================================================================
-# Root Input Variables
-# ==============================================================================
-# These variables define the configuration options for the root module.
-# They are passed down to customize the underlying VPC module.
-
 variable "aws_region" {
-  description = "The AWS Region where all resources will be created. We are using ap-south-1 (Mumbai) by default."
+  description = "The AWS Region where all resources will be created."
   type        = string
   default     = "ap-south-1"
 }
 
 variable "vpc_cidr" {
-  description = "The CIDR block for the VPC. Defines the overall IP address range."
+  description = "The CIDR block for the VPC."
   type        = string
   default     = "10.0.0.0/16"
 }
@@ -29,7 +23,7 @@ variable "availability_zones" {
 }
 
 variable "environment" {
-  description = "Name of the environment, used to tag and prefix resources (e.g. dev, staging, prod)."
+  description = "Name of the environment, used to tag resources."
   type        = string
   default     = "dev"
 }
